@@ -14,9 +14,9 @@ Full-stack developer in Nigeria and founder of **[Lynktern](https://lynktern.pro
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| **[Ada Atelier](https://adaatelier.vercel.app)** | Back office for a fashion & bag brand: orders, stock, customers, marketing, point of sale | React, TypeScript, Supabase, Recharts |
+| **[Ada Atelier](https://adaatelier.vercel.app)** | Online store with a 3D bag customizer, plus the brand's back office: orders, stock, point of sale | TanStack Start, React, Supabase, Stripe |
 | **[Shipixa](https://shipixa.vercel.app)** | Shipping & logistics platform | Node.js, Express, React, PostgreSQL, Paystack |
-| **[Classiq Store](https://classiqstore.pxxl.click)** | E-commerce storefront | Next.js, TypeScript, Prisma, Paystack |
+| **[Classiq Store](https://classiqstore.pxxl.click)** | Women's shoes & bags store with WhatsApp checkout and an AI admin assistant | Next.js, TypeScript, Supabase, Groq |
 | **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio & booking site | Next.js, Tailwind CSS |
 | **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app for Lagos, with a desktop landing page and an app-style mobile flow | React, Vite |
 | **[LUXE Motors](https://car-sandy-pi.vercel.app)** | Car dealership platform with accounts and listings | Next.js 14, TypeScript, Supabase |
