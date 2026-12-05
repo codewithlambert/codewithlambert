@@ -1,58 +1,36 @@
-# Hi there, I'm Lambert, The dev nextdoor👨‍💻
+# Hi, I'm Lambert 👋
 
-> Building modern web experiences with **React** & **TypeScript**
+Full-stack developer in Nigeria and founder of **[Lynktern](https://lynktern.pro)**. I build products for students and small businesses with **Next.js, TypeScript, Supabase and Python**, and I like putting AI in places where it saves people real time.
 
----
-
-## 🚀 About Me
-
-I'm a full-stack developer passionate about creating beautiful, functional web applications. With expertise in TypeScript and modern React, I build projects that combine great design with solid engineering.
-
-Currently crafting:
-- 🎨 Web design & UI development
-- 💼 Full-stack web applications  
-- 🛠️ Custom web solutions
+🌐 [Portfolio](https://lambert-s-portfolio.vercel.app) · 𝕏 [@_yk_lambert](https://x.com/_yk_lambert)
 
 ---
 
-## 💻 Featured Projects
+## What I'm building
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[Aesthura](https://aesthura.vercel.app)** | Interior design showcase website | TypeScript, React |
-| **[Lambert's Portfolio](https://lambert-s-portfolio.vercel.app)** | Modern personal portfolio | TypeScript, React |
-| **[Car Dealership](https://car-sandy-pi.vercel.app)** | Car sales platform | TypeScript, React |
-| **[LLM Chat App Template](https://github.com/codewithlambert/llm-chat-app-template)** | Conversational AI template | JavaScript, React |
-| **[Mimea](https://github.com/codewithlambert/mimea)** | Web application | JavaScript |
+**[Lynktern](https://lynktern.pro)**: an AI-assisted SIWES platform for Nigerian students. Students log their work, and an AI logbook generator (Python, FastAPI, Mistral) turns rough notes into formal logbook entries. Students can also scan handwritten logbooks into digital records, and supervisors and companies review entries on role-based dashboards. *(The code is closed source. See the [case study](https://lambert-s-portfolio.vercel.app/work/lynktern).)*
 
----
+## Selected work
 
-## 🛠️ Tech Stack
+| Project | What it is | Stack |
+|---------|------------|-------|
+| **[Ada Atelier](https://adaatelier.vercel.app)** | Back office for a fashion & bag brand: orders, stock, customers, marketing, point of sale | React, TypeScript, Supabase, Recharts |
+| **[Shipixa](https://shipixa.vercel.app)** | Shipping & logistics platform | Node.js, Express, React, PostgreSQL, Paystack |
+| **[Classiq Store](https://classiqstore.pxxl.click)** | E-commerce storefront | Next.js, TypeScript, Prisma, Paystack |
+| **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio & booking site | Next.js, Tailwind CSS |
+| **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app for Lagos, with a desktop landing page and an app-style mobile flow | React, Vite |
+| **[LUXE Motors](https://car-sandy-pi.vercel.app)** | Car dealership platform with accounts and listings | Next.js 14, TypeScript, Supabase |
 
-**Frontend:** React • TypeScript • JavaScript • HTML5 • CSS3  
-**Tools:** Git • Vercel • npm  
+Full case studies: [lambert-s-portfolio.vercel.app/work](https://lambert-s-portfolio.vercel.app/work)
 
----
+## Tools I use
 
-## 📊 GitHub Stats
-
-![codewithlambert's GitHub stats](https://github-readme-stats.vercel.app/api?username=codewithlambert&show_icons=true&theme=dark)
-
----
-
-## 🤝 Let's Connect
-
-- 💼 Check out my [portfolio](https://lambert-s-portfolio.vercel.app)
-- 📧 Open to collaborations & freelance opportunities
-- 🌐 Feel free to explore my repositories & contribute!
+**Frontend:** React · Next.js · TypeScript · Tailwind CSS · Vite
+**Backend & data:** Node.js · Python · FastAPI · Supabase · PostgreSQL · Prisma
+**AI:** Mistral · OpenAI · Gemini · Groq · OCR + LLM pipelines
+**Ship:** Vercel · Cloudflare Workers · Git
+**Motion:** Remotion · Blender · Three.js
 
 ---
 
-## 📌 Fun Facts
-
-- 🎯 I love turning design concepts into interactive web experiences
-- 🚀 Always learning new technologies and best practices
-- 💡 Problem-solving is my passion
-
----
-
+Open to freelance and product work. [Get in touch](https://lambert-s-portfolio.vercel.app/contact).
