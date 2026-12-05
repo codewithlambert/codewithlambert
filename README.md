@@ -8,15 +8,15 @@ Full-stack developer in Nigeria and founder of **[Lynktern](https://lynktern.pro
 
 ## What I'm building
 
-**[Lynktern](https://lynktern.pro)**: an AI-assisted SIWES platform for Nigerian students. Students log their work, and an AI logbook generator (Python, FastAPI, Mistral) turns rough notes into formal logbook entries. Students can also scan handwritten logbooks into digital records, and supervisors and companies review entries on role-based dashboards. *(The code is closed source. See the [case study](https://lambert-s-portfolio.vercel.app/work/lynktern).)*
+**[Lynktern](https://lynktern.pro)**: an AI-assisted SIWES platform for Nigerian students. Students log their work, and an AI logbook generator (Python, FastAPI, Mistral) turns rough notes into formal logbook entries. Students can also scan handwritten logbooks into digital records, and supervisors and companies can review them. *(The code is closed source. See the [case study](https://lambert-s-portfolio.vercel.app/work/lynktern).)*
 
 ## Selected work
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| **[Ada Atelier](https://adaatelier.vercel.app)** | Online store with a 3D bag customizer, plus the brand's back office: orders, stock, point of sale | TanStack Start, React, Supabase, Stripe |
+| **[Ada Atelier](https://adaatelier.vercel.app)** | Online store for a fashion & bag brand, with a 3D bag customizer | TanStack Start, React, Supabase, Stripe |
 | **[Shipixa](https://shipixa.vercel.app)** | Shipping & logistics platform | Node.js, Express, React, PostgreSQL, Paystack |
-| **[Classiq Store](https://classiqstore.pxxl.click)** | Women's shoes & bags store with WhatsApp checkout and an AI admin assistant | Next.js, TypeScript, Supabase, Groq |
+| **[Classiq Store](https://classiqstore.pxxl.click)** | Women's shoes & bags store with WhatsApp checkout and an AI shopping assistant | Next.js, TypeScript, Supabase, Groq |
 | **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio & booking site | Next.js, Tailwind CSS |
 | **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app for Lagos, with a desktop landing page and an app-style mobile flow | React, Vite |
 | **[LUXE Motors](https://car-sandy-pi.vercel.app)** | Car dealership platform with accounts and listings | Next.js 14, TypeScript, Supabase |
