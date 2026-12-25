@@ -6,7 +6,7 @@ AI engineer and full-stack developer in Port Harcourt, Nigeria. I fine-tune smal
 
 Founder of **[Lynktern](https://lynktern.pro)**, used by 429+ Nigerian students. Computer science at Rivers State University.
 
-[Portfolio](https://lambert-s-portfolio.vercel.app) · [Resume](https://lambert-s-portfolio.vercel.app/resume) · [X](https://x.com/_yk_lambert) · [Contact](https://lambert-s-portfolio.vercel.app/contact)
+[Portfolio](https://lambert-s-portfolio.vercel.app) · [Resume](https://lambert-s-portfolio.vercel.app/resume) · [X](https://x.com/dev_nextdoor) · [Contact](https://lambert-s-portfolio.vercel.app/contact)
 
 ## Teaching small models Nigerian Pidgin
 
