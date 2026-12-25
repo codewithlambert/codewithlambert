@@ -1,36 +1,39 @@
-# Hi, I'm Lambert 👋
+# Lambert
 
-Full-stack developer in Nigeria and founder of **[Lynktern](https://lynktern.pro)**. I build products for students and small businesses with **Next.js, TypeScript, Supabase and Python**, and I like putting AI in places where it saves people real time.
+AI engineer and full-stack developer in Port Harcourt, Nigeria. I fine-tune small language models, build products around them, and measure whether they work.
 
-🌐 [Portfolio](https://lambert-s-portfolio.vercel.app) · 𝕏 [@_yk_lambert](https://x.com/_yk_lambert)
+Founder of **[Lynktern](https://lynktern.pro)**, used by 429+ Nigerian students. Computer science at Rivers State University.
 
----
+[Portfolio](https://lambert-s-portfolio.vercel.app) · [Resume](https://lambert-s-portfolio.vercel.app/resume) · [X](https://x.com/_yk_lambert) · [Contact](https://lambert-s-portfolio.vercel.app/contact)
 
-## What I'm building
+## Teaching small models Nigerian Pidgin
 
-**[Lynktern](https://lynktern.pro)**: an AI-assisted SIWES platform for Nigerian students. Students log their work, and an AI logbook generator (Python, FastAPI, Mistral) turns rough notes into formal logbook entries. Students can also scan handwritten logbooks into digital records, and supervisors and companies can review them. *(The code is closed source. See the [case study](https://lambert-s-portfolio.vercel.app/work/lynktern).)*
+**[naija-pidgin-lm](https://github.com/codewithlambert/naija-pidgin-lm)**: before training, copying the English word for word beat every small model I tested at English→Pidgin. So I fine-tuned Gemma 3 1B and Qwen3 1.7B with LoRA, in under an hour each on free GPUs. Both now beat the copy baseline on all four tests.
 
-## Selected work
+<img src="assets/pidgin-results.png" width="640" alt="Bar chart of English to Pidgin chrF++ scores. Gemma 3 1B went from 47.2 to 83.1 and Qwen3 1.7B from 65.8 to 83.4 after LoRA. Copying the English scores 71.4.">
 
-| Project | What it is | Stack |
-|---------|------------|-------|
-| **[Ada Atelier](https://adaatelier.vercel.app)** | Online store for a fashion & bag brand, with a 3D bag customizer | TanStack Start, React, Supabase, Stripe |
-| **[Shipixa](https://shipixa.vercel.app)** | Shipping & logistics platform | Node.js, Express, React, PostgreSQL, Paystack |
-| **[Classiq Store](https://classiqstore.pxxl.click)** | Women's shoes & bags store with WhatsApp checkout and an AI shopping assistant | Next.js, TypeScript, Supabase, Groq |
-| **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio & booking site | Next.js, Tailwind CSS |
-| **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app for Lagos, with a desktop landing page and an app-style mobile flow | React, Vite |
-| **[LUXE Motors](https://car-sandy-pi.vercel.app)** | Car dealership platform with accounts and listings | Next.js 14, TypeScript, Supabase |
+- **Open:** 13,669 licensed sentence pairs, every score and every model output.
+- **Still broken:** going from Pidgin to English, both models often leave Pidgin words untranslated, and the score hides it. That's next.
 
-Full case studies: [lambert-s-portfolio.vercel.app/work](https://lambert-s-portfolio.vercel.app/work)
+## Also building
 
-## Tools I use
+**[Lynktern](https://lambert-s-portfolio.vercel.app/work/lynktern)**: one app for a student's whole degree. The AI tutor answers from the student's own notes and cites the page, handwritten logbooks are read from photos, and internships are matched with pgvector. Text generation falls back across several AI providers when one fails. *Closed source; the link is the case study.*
 
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS · Vite
-**Backend & data:** Node.js · Python · FastAPI · Supabase · PostgreSQL · Prisma
-**AI:** Mistral · OpenAI · Gemini · Groq · OCR + LLM pipelines
-**Ship:** Vercel · Cloudflare Workers · Git
-**Motion:** Remotion · Blender · Three.js
+**[Haise](https://lambert-s-portfolio.vercel.app/work/haise)**: my personal AI, with semantic memory, a tone classifier I trained myself (0.60 macro-F1 across six moods, against 0.17 for guessing) and an eval harness. *Not public yet.*
 
----
+## Client and product work
 
-Open to freelance and product work. [Get in touch](https://lambert-s-portfolio.vercel.app/contact).
+| Project | What it is |
+|---|---|
+| **[Ada Atelier](https://adaatelier.vercel.app)** | Store for a fashion and bag brand, with a 3D bag customizer, plus its back office |
+| **[Bahdel](https://bahdelcs.vercel.app)** | Website for a Port Harcourt contracting company |
+| **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app, launching in Port Harcourt |
+| **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio and booking site |
+
+I also make the [launch films](https://lambert-s-portfolio.vercel.app/motion) for what I build, with Remotion, Blender and Three.js.
+
+## Tools
+
+**AI:** PyTorch · LoRA · scikit-learn · pgvector · Gemini · Groq · Mistral · OpenAI  
+**Backend:** Python · FastAPI · Node.js · Supabase · PostgreSQL  
+**Frontend:** TypeScript · React · Next.js · Tailwind CSS
