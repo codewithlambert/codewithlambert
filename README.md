@@ -4,7 +4,7 @@
 
 AI engineer and full-stack developer in Port Harcourt, Nigeria. I fine-tune small language models, build products around them, and measure whether they work.
 
-Founder of **[Lynktern](https://lynktern.pro)**, used by 429+ Nigerian students. Computer science at Rivers State University.
+Founder of **[Lynktern](https://lynktern.pro)**, with 429 Nigerian students signed up. Computer science at Rivers State University.
 
 [Portfolio](https://lambert-s-portfolio.vercel.app) · [Resume](https://lambert-s-portfolio.vercel.app/resume) · [X](https://x.com/dev_nextdoor) · [Contact](https://lambert-s-portfolio.vercel.app/contact)
 
@@ -29,7 +29,7 @@ Founder of **[Lynktern](https://lynktern.pro)**, used by 429+ Nigerian students.
 |---|---|
 | **[Ada Atelier](https://adaatelier.vercel.app)** | Store for a fashion and bag brand, with a 3D bag customizer, plus its back office |
 | **[Bahdel](https://bahdelcs.vercel.app)** | Website for a Port Harcourt contracting company |
-| **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app, launching in Port Harcourt |
+| **[Cha Chow](https://chachow.vercel.app)** | Food delivery web app for Rivers State University |
 | **[Aesthura](https://aesthura.vercel.app)** | Interior design portfolio and booking site |
 
 I also make the [launch films](https://lambert-s-portfolio.vercel.app/motion) for what I build, with Remotion, Blender and Three.js.
