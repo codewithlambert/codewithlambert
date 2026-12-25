@@ -1,4 +1,6 @@
-# Lambert
+<a href="https://lambert-s-portfolio.vercel.app"><img src="assets/header.png" width="100%" alt="lambert. AI engineer, developer and motion designer."></a>
+
+# Hi, I'm Lambert
 
 AI engineer and full-stack developer in Port Harcourt, Nigeria. I fine-tune small language models, build products around them, and measure whether they work.
 
